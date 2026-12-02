@@ -11,6 +11,14 @@
 ### ⚙️ Miscellaneous Tasks
 
 - Fix release workflow (#15)
+## 1.4.5 (2026-12-02)
+
+<!-- Release notes generated using configuration in .github/release.yml at master -->
+
+
+
+**Full Changelog**: https://github.com/Xerrion/RaidLogAuto/compare/1.4.4...1.4.5
+
 ## 1.4.4 (2026-11-18)
 
 <!-- Release notes generated using configuration in .github/release.yml at master -->
