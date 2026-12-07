@@ -11,6 +11,17 @@
 ### ⚙️ Miscellaneous Tasks
 
 - Fix release workflow (#15)
+## 1.4.6 (2026-12-07)
+
+<!-- Release notes generated using configuration in .github/release.yml at master -->
+
+## What's Changed
+### ⚙️ Other Changes
+* ci: move PR labeler off pull_request_target by @Xerrion in https://github.com/Xerrion/RaidLogAuto/pull/62
+
+
+**Full Changelog**: https://github.com/Xerrion/RaidLogAuto/compare/1.4.5...1.4.6
+
 ## 1.4.5 (2026-12-02)
 
 <!-- Release notes generated using configuration in .github/release.yml at master -->
